@@ -86,9 +86,32 @@ java -jar hayaath-pos-1.0.0.jar --spring.profiles.active=postgres
 
 with `DB_URL`, `DB_USER` and `DB_PASSWORD` set.
 
+## Try it on your own computer (macOS / Linux)
+
+```bash
+cd hayaath-pos
+./run-local.sh
+```
+
+The script does everything in one go:
+1. It uses Java 21, Node and Maven from your computer if they're there. Anything missing is downloaded once into `hayaath-pos/.tools` and checksum-checked. Nothing is installed system-wide and no admin password is needed.
+2. It builds the screens and the server, but only when something changed.
+3. It starts the server and opens http://localhost:8080 in your browser.
+
+Press **Ctrl+C** to stop. Options:
+
+| Command | What it does |
+|---|---|
+| `./run-local.sh --dev` | also starts the React dev server on http://localhost:5173, which reloads the page when you edit the code |
+| `./run-local.sh --rebuild` | builds again even if nothing changed |
+| `./run-local.sh --reset` | starts with an empty database; the old one is kept as `data-backup-…` |
+| `PORT=9090 ./run-local.sh` | uses another port |
+
+The first run downloads about 250 MB and takes a few minutes. After that it starts in about 10 seconds. The server log is in `data/pos.log`.
+
 ## Building
 
-You need Java 21, Maven 3.9+ and Node 20+.
+`run-local.sh` builds for you. To build by hand you need Java 21, Maven 3.9+ and Node 20+.
 
 ```bash
 ./build.sh
