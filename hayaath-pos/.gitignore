@@ -5,3 +5,4 @@ backend/src/main/resources/static/
 data/
 backend/data/
 *.log
+*.tsbuildinfo
