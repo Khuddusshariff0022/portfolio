@@ -1,0 +1,1155 @@
+[
+ {
+  "name": "Special Mandi",
+  "station": "Mandi & BBQ",
+  "items": [
+   {
+    "name": "Chicken Mandi",
+    "variants": [
+     {
+      "label": "Single",
+      "price": 270
+     },
+     {
+      "label": "2 Persons",
+      "price": 530
+     },
+     {
+      "label": "3 Persons",
+      "price": 880
+     },
+     {
+      "label": "4 Persons",
+      "price": 990
+     },
+     {
+      "label": "5 Persons",
+      "price": 1150
+     }
+    ]
+   },
+   {
+    "name": "Chicken Juicy Mandi",
+    "variants": [
+     {
+      "label": "Single",
+      "price": 290
+     },
+     {
+      "label": "2 Persons",
+      "price": 550
+     },
+     {
+      "label": "3 Persons",
+      "price": 900
+     },
+     {
+      "label": "4 Persons",
+      "price": 1000
+     }
+    ]
+   },
+   {
+    "name": "Mutton Mandi",
+    "variants": [
+     {
+      "label": "Single",
+      "price": 370
+     },
+     {
+      "label": "2 Persons",
+      "price": 730
+     },
+     {
+      "label": "3 Persons",
+      "price": 1080
+     },
+     {
+      "label": "4 Persons",
+      "price": 1450
+     }
+    ]
+   },
+   {
+    "name": "Mutton Juicy Mandi",
+    "variants": [
+     {
+      "label": "Single",
+      "price": 390
+     },
+     {
+      "label": "2 Persons",
+      "price": 780
+     },
+     {
+      "label": "3 Persons",
+      "price": 1120
+     },
+     {
+      "label": "4 Persons",
+      "price": 1500
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Mandi Extras",
+  "station": "Mandi & BBQ",
+  "items": [
+   {
+    "name": "Mandi Rice",
+    "variants": [
+     {
+      "label": "Regular",
+      "price": 120
+     }
+    ]
+   },
+   {
+    "name": "Mandi Pieces",
+    "variants": [
+     {
+      "label": "Regular",
+      "price": 250
+     }
+    ]
+   },
+   {
+    "name": "Extra Juicy",
+    "variants": [
+     {
+      "label": "Regular",
+      "price": 40
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Barbeque",
+  "station": "Mandi & BBQ",
+  "items": [
+   {
+    "name": "Alfaham Chicken",
+    "variants": [
+     {
+      "label": "Half",
+      "price": 260
+     },
+     {
+      "label": "Full",
+      "price": 500
+     }
+    ]
+   },
+   {
+    "name": "Alfaham Chicken Juicy",
+    "variants": [
+     {
+      "label": "Half",
+      "price": 280
+     },
+     {
+      "label": "Full",
+      "price": 550
+     }
+    ]
+   },
+   {
+    "name": "Alfaham Chicken Peri Peri",
+    "variants": [
+     {
+      "label": "Half",
+      "price": 270
+     },
+     {
+      "label": "Full",
+      "price": 520
+     }
+    ]
+   },
+   {
+    "name": "Kalmi Kabab",
+    "variants": [
+     {
+      "label": "Regular",
+      "price": 130
+     }
+    ]
+   },
+   {
+    "name": "Juicy Kalmi",
+    "variants": [
+     {
+      "label": "Regular",
+      "price": 140
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Curries & Gravies",
+  "station": "Kitchen",
+  "items": [
+   {
+    "name": "Chicken Hyderabadi Gravy",
+    "variants": [
+     {
+      "label": "Half",
+      "price": 180
+     },
+     {
+      "label": "Full",
+      "price": 350
+     }
+    ]
+   },
+   {
+    "name": "Chicken Kolhapuri Gravy",
+    "variants": [
+     {
+      "label": "Half",
+      "price": 180
+     },
+     {
+      "label": "Full",
+      "price": 350
+     }
+    ]
+   },
+   {
+    "name": "Butter Chicken Masala",
+    "variants": [
+     {
+      "label": "Half",
+      "price": 180
+     },
+     {
+      "label": "Full",
+      "price": 350
+     }
+    ]
+   },
+   {
+    "name": "Chicken Kadai Masala",
+    "variants": [
+     {
+      "label": "Half",
+      "price": 180
+     },
+     {
+      "label": "Full",
+      "price": 350
+     }
+    ]
+   },
+   {
+    "name": "Chicken Angara Masala",
+    "variants": [
+     {
+      "label": "Half",
+      "price": 180
+     },
+     {
+      "label": "Full",
+      "price": 360
+     }
+    ]
+   },
+   {
+    "name": "Afghani Chicken Masala",
+    "variants": [
+     {
+      "label": "Half",
+      "price": 180
+     },
+     {
+      "label": "Full",
+      "price": 350
+     }
+    ]
+   },
+   {
+    "name": "Chicken Kaju Gravy",
+    "variants": [
+     {
+      "label": "Half",
+      "price": 190
+     },
+     {
+      "label": "Full",
+      "price": 380
+     }
+    ]
+   },
+   {
+    "name": "Chicken Mughlai Masala",
+    "variants": [
+     {
+      "label": "Half",
+      "price": 190
+     },
+     {
+      "label": "Full",
+      "price": 370
+     }
+    ]
+   },
+   {
+    "name": "Chicken Chilli Masala",
+    "variants": [
+     {
+      "label": "Half",
+      "price": 170
+     },
+     {
+      "label": "Full",
+      "price": 340
+     }
+    ]
+   },
+   {
+    "name": "Chicken Manchurian Masala",
+    "variants": [
+     {
+      "label": "Half",
+      "price": 180
+     },
+     {
+      "label": "Full",
+      "price": 350
+     }
+    ]
+   },
+   {
+    "name": "Mutton Hyderabadi Masala",
+    "variants": [
+     {
+      "label": "Half",
+      "price": 280
+     },
+     {
+      "label": "Full",
+      "price": 540
+     }
+    ]
+   },
+   {
+    "name": "Mutton Kolhapuri Masala",
+    "variants": [
+     {
+      "label": "Half",
+      "price": 280
+     },
+     {
+      "label": "Full",
+      "price": 540
+     }
+    ]
+   },
+   {
+    "name": "Mutton Angara Masala",
+    "variants": [
+     {
+      "label": "Half",
+      "price": 280
+     },
+     {
+      "label": "Full",
+      "price": 550
+     }
+    ]
+   },
+   {
+    "name": "Mutton Paper Masala",
+    "variants": [
+     {
+      "label": "Half",
+      "price": 290
+     },
+     {
+      "label": "Full",
+      "price": 560
+     }
+    ]
+   },
+   {
+    "name": "Mutton Kadai Masala",
+    "variants": [
+     {
+      "label": "Half",
+      "price": 280
+     },
+     {
+      "label": "Full",
+      "price": 540
+     }
+    ]
+   },
+   {
+    "name": "Mutton Korma",
+    "variants": [
+     {
+      "label": "Half",
+      "price": 280
+     },
+     {
+      "label": "Full",
+      "price": 540
+     }
+    ]
+   },
+   {
+    "name": "Mutton Kaju Gravy",
+    "variants": [
+     {
+      "label": "Half",
+      "price": 290
+     },
+     {
+      "label": "Full",
+      "price": 560
+     }
+    ]
+   },
+   {
+    "name": "Mutton Mughlai Masala",
+    "variants": [
+     {
+      "label": "Half",
+      "price": 290
+     },
+     {
+      "label": "Full",
+      "price": 560
+     }
+    ]
+   },
+   {
+    "name": "Mutton Chops Masala",
+    "variants": [
+     {
+      "label": "Half",
+      "price": 280
+     },
+     {
+      "label": "Full",
+      "price": 560
+     }
+    ]
+   },
+   {
+    "name": "Paneer Butter Masala",
+    "variants": [
+     {
+      "label": "Regular",
+      "price": 230
+     }
+    ]
+   },
+   {
+    "name": "Paneer Kadai Masala",
+    "variants": [
+     {
+      "label": "Regular",
+      "price": 220
+     }
+    ]
+   },
+   {
+    "name": "Paneer Chilli Masala",
+    "variants": [
+     {
+      "label": "Regular",
+      "price": 180
+     }
+    ]
+   },
+   {
+    "name": "Egg Mughlai Masala",
+    "variants": [
+     {
+      "label": "Regular",
+      "price": 140
+     }
+    ]
+   },
+   {
+    "name": "Egg Masala",
+    "variants": [
+     {
+      "label": "Half",
+      "price": 70
+     },
+     {
+      "label": "Full",
+      "price": 120
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Chinese & Dry",
+  "station": "Chinese",
+  "items": [
+   {
+    "name": "Chicken Kabab",
+    "variants": [
+     {
+      "label": "Half",
+      "price": 130
+     },
+     {
+      "label": "Full",
+      "price": 260
+     }
+    ]
+   },
+   {
+    "name": "Chicken Chilli",
+    "variants": [
+     {
+      "label": "Half",
+      "price": 170
+     },
+     {
+      "label": "Full",
+      "price": 340
+     }
+    ]
+   },
+   {
+    "name": "Chicken Manchurian",
+    "variants": [
+     {
+      "label": "Half",
+      "price": 170
+     },
+     {
+      "label": "Full",
+      "price": 340
+     }
+    ]
+   },
+   {
+    "name": "Lemon Chicken",
+    "variants": [
+     {
+      "label": "Half",
+      "price": 170
+     },
+     {
+      "label": "Full",
+      "price": 340
+     }
+    ]
+   },
+   {
+    "name": "Chicken 65",
+    "variants": [
+     {
+      "label": "Half",
+      "price": 170
+     },
+     {
+      "label": "Full",
+      "price": 330
+     }
+    ]
+   },
+   {
+    "name": "Chicken 95",
+    "variants": [
+     {
+      "label": "Half",
+      "price": 170
+     },
+     {
+      "label": "Full",
+      "price": 340
+     }
+    ]
+   },
+   {
+    "name": "Chicken Paper Dry",
+    "variants": [
+     {
+      "label": "Half",
+      "price": 170
+     },
+     {
+      "label": "Full",
+      "price": 340
+     }
+    ]
+   },
+   {
+    "name": "Chicken Garlic Dry",
+    "variants": [
+     {
+      "label": "Half",
+      "price": 170
+     },
+     {
+      "label": "Full",
+      "price": 340
+     }
+    ]
+   },
+   {
+    "name": "Chicken Ghee Roast",
+    "variants": [
+     {
+      "label": "Half",
+      "price": 180
+     },
+     {
+      "label": "Full",
+      "price": 350
+     }
+    ]
+   },
+   {
+    "name": "Mutton Garlic Dry",
+    "variants": [
+     {
+      "label": "Half",
+      "price": 270
+     },
+     {
+      "label": "Full",
+      "price": 520
+     }
+    ]
+   },
+   {
+    "name": "Mutton Paper Dry",
+    "variants": [
+     {
+      "label": "Half",
+      "price": 270
+     },
+     {
+      "label": "Full",
+      "price": 520
+     }
+    ]
+   },
+   {
+    "name": "Mutton Ghee Roast",
+    "variants": [
+     {
+      "label": "Half",
+      "price": 280
+     },
+     {
+      "label": "Full",
+      "price": 540
+     }
+    ]
+   },
+   {
+    "name": "Mutton Chops",
+    "variants": [
+     {
+      "label": "Half",
+      "price": 270
+     },
+     {
+      "label": "Full",
+      "price": 540
+     }
+    ]
+   },
+   {
+    "name": "Lollipop Deep Fry",
+    "variants": [
+     {
+      "label": "Half",
+      "price": 140
+     },
+     {
+      "label": "Full",
+      "price": 280
+     }
+    ]
+   },
+   {
+    "name": "Lollipop Manchurian",
+    "variants": [
+     {
+      "label": "Half",
+      "price": 170
+     },
+     {
+      "label": "Full",
+      "price": 340
+     }
+    ]
+   },
+   {
+    "name": "Paneer Chilli Dry",
+    "variants": [
+     {
+      "label": "Regular",
+      "price": 180
+     }
+    ]
+   },
+   {
+    "name": "Egg Paper Dry",
+    "variants": [
+     {
+      "label": "Regular",
+      "price": 80
+     }
+    ]
+   },
+   {
+    "name": "Egg Chilli",
+    "variants": [
+     {
+      "label": "Regular",
+      "price": 80
+     }
+    ]
+   },
+   {
+    "name": "Egg Manchurian",
+    "variants": [
+     {
+      "label": "Regular",
+      "price": 90
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Rice & Noodles",
+  "station": "Kitchen",
+  "items": [
+   {
+    "name": "Mutton Dum Biryani",
+    "variants": [
+     {
+      "label": "Half",
+      "price": 240
+     },
+     {
+      "label": "Full",
+      "price": 270
+     }
+    ]
+   },
+   {
+    "name": "Chicken Dum Biryani",
+    "variants": [
+     {
+      "label": "Half",
+      "price": 140
+     },
+     {
+      "label": "Full",
+      "price": 160
+     }
+    ]
+   },
+   {
+    "name": "Biryani Rice",
+    "variants": [
+     {
+      "label": "Half",
+      "price": 70
+     },
+     {
+      "label": "Full",
+      "price": 80
+     }
+    ]
+   },
+   {
+    "name": "Ghee Rice",
+    "variants": [
+     {
+      "label": "Half",
+      "price": 60
+     },
+     {
+      "label": "Full",
+      "price": 70
+     }
+    ]
+   },
+   {
+    "name": "Jeera Rice",
+    "variants": [
+     {
+      "label": "Regular",
+      "price": 100
+     }
+    ]
+   },
+   {
+    "name": "Chicken Fried Rice",
+    "variants": [
+     {
+      "label": "Regular",
+      "price": 160
+     }
+    ]
+   },
+   {
+    "name": "Mutton Fried Rice",
+    "variants": [
+     {
+      "label": "Regular",
+      "price": 260
+     }
+    ]
+   },
+   {
+    "name": "Egg Fried Rice",
+    "variants": [
+     {
+      "label": "Regular",
+      "price": 120
+     }
+    ]
+   },
+   {
+    "name": "Veg Fried Rice",
+    "variants": [
+     {
+      "label": "Regular",
+      "price": 100
+     }
+    ]
+   },
+   {
+    "name": "Paneer Fried Rice",
+    "variants": [
+     {
+      "label": "Regular",
+      "price": 140
+     }
+    ]
+   },
+   {
+    "name": "Chicken Noodles",
+    "variants": [
+     {
+      "label": "Regular",
+      "price": 170
+     }
+    ]
+   },
+   {
+    "name": "Egg Noodles",
+    "variants": [
+     {
+      "label": "Regular",
+      "price": 120
+     }
+    ]
+   },
+   {
+    "name": "Veg Noodles",
+    "variants": [
+     {
+      "label": "Regular",
+      "price": 120
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Shawarma",
+  "station": "Kitchen",
+  "items": [
+   {
+    "name": "Shawarma",
+    "variants": [
+     {
+      "label": "Regular",
+      "price": 80
+     }
+    ]
+   },
+   {
+    "name": "S.P. Shawarma",
+    "variants": [
+     {
+      "label": "Regular",
+      "price": 120
+     }
+    ]
+   },
+   {
+    "name": "Plate Shawarma",
+    "variants": [
+     {
+      "label": "Regular",
+      "price": 130
+     }
+    ]
+   },
+   {
+    "name": "Shawarma Khubus",
+    "variants": [
+     {
+      "label": "Regular",
+      "price": 15
+     }
+    ]
+   },
+   {
+    "name": "Extra Mayonnaise",
+    "variants": [
+     {
+      "label": "Regular",
+      "price": 20
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Breads",
+  "station": "Kitchen",
+  "items": [
+   {
+    "name": "Kerala Parota",
+    "variants": [
+     {
+      "label": "Regular",
+      "price": 30
+     }
+    ]
+   },
+   {
+    "name": "Special Parota",
+    "variants": [
+     {
+      "label": "Regular",
+      "price": 35
+     }
+    ]
+   },
+   {
+    "name": "Coin Parota",
+    "variants": [
+     {
+      "label": "Regular",
+      "price": 20
+     }
+    ]
+   },
+   {
+    "name": "Silon Parota",
+    "variants": [
+     {
+      "label": "Regular",
+      "price": 35
+     }
+    ]
+   },
+   {
+    "name": "Wheat Parota",
+    "variants": [
+     {
+      "label": "Regular",
+      "price": 35
+     }
+    ]
+   },
+   {
+    "name": "Anda Parota",
+    "variants": [
+     {
+      "label": "Regular",
+      "price": 65
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Sides & Extras",
+  "station": "Kitchen",
+  "items": [
+   {
+    "name": "Daal Fry",
+    "variants": [
+     {
+      "label": "Regular",
+      "price": 120
+     }
+    ]
+   },
+   {
+    "name": "Daal Tadka",
+    "variants": [
+     {
+      "label": "Regular",
+      "price": 130
+     }
+    ]
+   },
+   {
+    "name": "Egg Bhurji",
+    "variants": [
+     {
+      "label": "Regular",
+      "price": 80
+     }
+    ]
+   },
+   {
+    "name": "Omelette",
+    "variants": [
+     {
+      "label": "Regular",
+      "price": 25
+     }
+    ]
+   },
+   {
+    "name": "Omelette Double",
+    "variants": [
+     {
+      "label": "Regular",
+      "price": 50
+     }
+    ]
+   },
+   {
+    "name": "Boiled Egg",
+    "variants": [
+     {
+      "label": "Regular",
+      "price": 15
+     }
+    ]
+   },
+   {
+    "name": "Quarter Rice",
+    "variants": [
+     {
+      "label": "Regular",
+      "price": 40
+     }
+    ]
+   },
+   {
+    "name": "Paan",
+    "variants": [
+     {
+      "label": "Regular",
+      "price": 20
+     }
+    ]
+   },
+   {
+    "name": "Parcel",
+    "variants": [
+     {
+      "label": "Regular",
+      "price": 50
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Beverages",
+  "station": "Counter",
+  "items": [
+   {
+    "name": "Water Bottle ½ Ltr",
+    "variants": [
+     {
+      "label": "Regular",
+      "price": 10
+     }
+    ]
+   },
+   {
+    "name": "Water Bottle 1 Ltr",
+    "variants": [
+     {
+      "label": "Regular",
+      "price": 20
+     }
+    ]
+   },
+   {
+    "name": "Water Bottle 2 Ltr",
+    "variants": [
+     {
+      "label": "Regular",
+      "price": 30
+     }
+    ]
+   },
+   {
+    "name": "7UP",
+    "variants": [
+     {
+      "label": "Regular",
+      "price": 20
+     }
+    ]
+   },
+   {
+    "name": "Campa 200 ml",
+    "variants": [
+     {
+      "label": "Regular",
+      "price": 15
+     }
+    ]
+   },
+   {
+    "name": "Campa 500 ml",
+    "variants": [
+     {
+      "label": "Regular",
+      "price": 25
+     }
+    ]
+   },
+   {
+    "name": "Campa 1 Ltr",
+    "variants": [
+     {
+      "label": "Regular",
+      "price": 45
+     }
+    ]
+   },
+   {
+    "name": "Campa 2 Ltr",
+    "variants": [
+     {
+      "label": "Regular",
+      "price": 100
+     }
+    ]
+   },
+   {
+    "name": "Goli Soda",
+    "variants": [
+     {
+      "label": "Regular",
+      "price": 35
+     }
+    ]
+   }
+  ]
+ }
+]

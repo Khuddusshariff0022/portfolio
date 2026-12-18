@@ -1,0 +1,9 @@
+{
+  "name": "Hayaath Palace POS",
+  "short_name": "Hayaath POS",
+  "start_url": "/login",
+  "display": "standalone",
+  "background_color": "#0E2F27",
+  "theme_color": "#0E2F27",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

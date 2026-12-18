@@ -1,0 +1,610 @@
+{
+ "7UP": [
+  "7UP",
+  "Full"
+ ],
+ "AFGANI CHICKEN MASALA FULL": [
+  "Afghani Chicken Masala",
+  "Full"
+ ],
+ "AFGANI CHICKEN MASALA HALF": [
+  "Afghani Chicken Masala",
+  "Half"
+ ],
+ "ALFAHAM CHICKEN FULL": [
+  "Alfaham Chicken",
+  "Full"
+ ],
+ "ALFAHAM CHICKEN HALF": [
+  "Alfaham Chicken",
+  "Half"
+ ],
+ "ALFAHAM CHICKEN JUICY FULL": [
+  "Alfaham Chicken Juicy",
+  "Full"
+ ],
+ "ALFAHAM CHICKEN JUICY HALF": [
+  "Alfaham Chicken Juicy",
+  "Half"
+ ],
+ "ALFAHAN CHICKEN PERI PERI FULL": [
+  "Alfaham Chicken Peri Peri",
+  "Full"
+ ],
+ "ALFAHAN CHICKEN PERI PERI HALF": [
+  "Alfaham Chicken Peri Peri",
+  "Half"
+ ],
+ "ANDA PAROTA": [
+  "Anda Parota",
+  "Full"
+ ],
+ "BIRYANI RICE FULL": [
+  "Biryani Rice",
+  "Full"
+ ],
+ "BIRYANI RICE HALF": [
+  "Biryani Rice",
+  "Half"
+ ],
+ "BOILED EGG": [
+  "Boiled Egg",
+  "Full"
+ ],
+ "BUTTER CHICKEN MASALA FULL": [
+  "Butter Chicken Masala",
+  "Full"
+ ],
+ "BUTTER CHICKEN MASALA HALF": [
+  "Butter Chicken Masala",
+  "Half"
+ ],
+ "CAMPA - 1LTR": [
+  "Campa 1 Ltr",
+  "Full"
+ ],
+ "CAMPA - 200ML": [
+  "Campa 200 ml",
+  "Full"
+ ],
+ "CAMPA - 2LTR": [
+  "Campa 2 Ltr",
+  "Full"
+ ],
+ "CAMPA - 500ML": [
+  "Campa 500 ml",
+  "Full"
+ ],
+ "CHICKEN 65 FULL": [
+  "Chicken 65",
+  "Full"
+ ],
+ "CHICKEN 65 HALF": [
+  "Chicken 65",
+  "Half"
+ ],
+ "CHICKEN 95 FULL": [
+  "Chicken 95",
+  "Full"
+ ],
+ "CHICKEN 95 HALF": [
+  "Chicken 95",
+  "Half"
+ ],
+ "CHICKEN ANGARA MASALA FULL": [
+  "Chicken Angara Masala",
+  "Full"
+ ],
+ "CHICKEN ANGARA MASALA HALF": [
+  "Chicken Angara Masala",
+  "Half"
+ ],
+ "CHICKEN CHILLI FULL": [
+  "Chicken Chilli",
+  "Full"
+ ],
+ "CHICKEN CHILLI HALF": [
+  "Chicken Chilli",
+  "Half"
+ ],
+ "CHICKEN CHILLI MASALA FULL": [
+  "Chicken Chilli Masala",
+  "Full"
+ ],
+ "CHICKEN CHILLI MASALA HALF": [
+  "Chicken Chilli Masala",
+  "Half"
+ ],
+ "CHICKEN DUM BIRIYANI FULL": [
+  "Chicken Dum Biryani",
+  "Full"
+ ],
+ "CHICKEN DUM BIRIYANI HALF": [
+  "Chicken Dum Biryani",
+  "Half"
+ ],
+ "CHICKEN FRIED RICE": [
+  "Chicken Fried Rice",
+  "Full"
+ ],
+ "CHICKEN GARLIC DRY FULL": [
+  "Chicken Garlic Dry",
+  "Full"
+ ],
+ "CHICKEN GARLIC DRY HALF": [
+  "Chicken Garlic Dry",
+  "Half"
+ ],
+ "CHICKEN GEE ROAST FULL": [
+  "Chicken Ghee Roast",
+  "Full"
+ ],
+ "CHICKEN GEE ROAST HALF": [
+  "Chicken Ghee Roast",
+  "Half"
+ ],
+ "CHICKEN HYDERABADI GRAVY FULL": [
+  "Chicken Hyderabadi Gravy",
+  "Full"
+ ],
+ "CHICKEN HYDERABADI GRAVY HALF": [
+  "Chicken Hyderabadi Gravy",
+  "Half"
+ ],
+ "CHICKEN JUICY MANDI 3 MEMBERS": [
+  "Chicken Juicy Mandi",
+  "3 Persons"
+ ],
+ "CHICKEN JUICY MANDI SINGLE": [
+  "Chicken Juicy Mandi",
+  "Single"
+ ],
+ "CHICKEN KABAB FULL": [
+  "Chicken Kabab",
+  "Full"
+ ],
+ "CHICKEN KABAB HALF": [
+  "Chicken Kabab",
+  "Half"
+ ],
+ "CHICKEN KADAI MASALA FULL": [
+  "Chicken Kadai Masala",
+  "Full"
+ ],
+ "CHICKEN KADAI MASALA HALF": [
+  "Chicken Kadai Masala",
+  "Half"
+ ],
+ "CHICKEN KAJU GRAVY FULL": [
+  "Chicken Kaju Gravy",
+  "Full"
+ ],
+ "CHICKEN KAJU GRAVY HALF": [
+  "Chicken Kaju Gravy",
+  "Half"
+ ],
+ "CHICKEN KOLHAPURI GRAVY FULL": [
+  "Chicken Kolhapuri Gravy",
+  "Full"
+ ],
+ "CHICKEN KOLHAPURI GRAVY HALF": [
+  "Chicken Kolhapuri Gravy",
+  "Half"
+ ],
+ "CHICKEN MANCHURI FULL": [
+  "Chicken Manchurian",
+  "Full"
+ ],
+ "CHICKEN MANCHURI HALF": [
+  "Chicken Manchurian",
+  "Half"
+ ],
+ "CHICKEN MANCHURIAN MASALA FULL": [
+  "Chicken Manchurian Masala",
+  "Full"
+ ],
+ "CHICKEN MANCHURIAN MASALA HALF": [
+  "Chicken Manchurian Masala",
+  "Half"
+ ],
+ "CHICKEN MANDI 2 MEMB": [
+  "Chicken Mandi",
+  "2 Persons"
+ ],
+ "CHICKEN MANDI 3 MEMBERS": [
+  "Chicken Mandi",
+  "3 Persons"
+ ],
+ "CHICKEN MANDI 4 MEMB": [
+  "Chicken Mandi",
+  "4 Persons"
+ ],
+ "CHICKEN MANDI 5 MEMBERS": [
+  "Chicken Mandi",
+  "5 Persons"
+ ],
+ "CHICKEN MANDI JUICY 2 MEMB": [
+  "Chicken Juicy Mandi",
+  "2 Persons"
+ ],
+ "CHICKEN MANDI JUICY 4 MEMB": [
+  "Chicken Juicy Mandi",
+  "4 Persons"
+ ],
+ "CHICKEN MANDI SINGLE": [
+  "Chicken Mandi",
+  "Single"
+ ],
+ "CHICKEN MUGHLAI MASALA HALF": [
+  "Chicken Mughlai Masala",
+  "Half"
+ ],
+ "CHICKEN NOODLES": [
+  "Chicken Noodles",
+  "Full"
+ ],
+ "CHICKEN PAPER DRY FULL": [
+  "Chicken Paper Dry",
+  "Full"
+ ],
+ "CHICKEN PAPER DRY HALF": [
+  "Chicken Paper Dry",
+  "Half"
+ ],
+ "CKEN MUGHLAI MASALA FULL": [
+  "Chicken Mughlai Masala",
+  "Full"
+ ],
+ "COIN PAROTA": [
+  "Coin Parota",
+  "Full"
+ ],
+ "DAAL FRY": [
+  "Daal Fry",
+  "Full"
+ ],
+ "DAAL TADKA": [
+  "Daal Tadka",
+  "Full"
+ ],
+ "EGG CHILLI": [
+  "Egg Chilli",
+  "Full"
+ ],
+ "EGG FRIED RICE": [
+  "Egg Fried Rice",
+  "Full"
+ ],
+ "EGG MANCHURIAN": [
+  "Egg Manchurian",
+  "Full"
+ ],
+ "EGG MASALA FULL": [
+  "Egg Masala",
+  "Full"
+ ],
+ "EGG MASALA HALF": [
+  "Egg Masala",
+  "Half"
+ ],
+ "EGG MUGHALAI MASALA": [
+  "Egg Mughlai Masala",
+  "Full"
+ ],
+ "EGG NOODLES": [
+  "Egg Noodles",
+  "Full"
+ ],
+ "EGG PAPER DRY": [
+  "Egg Paper Dry",
+  "Full"
+ ],
+ "EXTRA MAYONISE": [
+  "Extra Mayonnaise",
+  "Full"
+ ],
+ "EXTRA JUICY": [
+  "Extra Juicy",
+  "Full"
+ ],
+ "GHEE RICE FULL": [
+  "Ghee Rice",
+  "Full"
+ ],
+ "GHEE RICE HALF": [
+  "Ghee Rice",
+  "Half"
+ ],
+ "GOLI SODA": [
+  "Goli Soda",
+  "Full"
+ ],
+ "JEERA RICE": [
+  "Jeera Rice",
+  "Full"
+ ],
+ "JUICY KALMI": [
+  "Juicy Kalmi",
+  "Full"
+ ],
+ "KALMI KABAB": [
+  "Kalmi Kabab",
+  "Full"
+ ],
+ "KERALA PAROTA": [
+  "Kerala Parota",
+  "Full"
+ ],
+ "LEMON CHICKEN FULL": [
+  "Lemon Chicken",
+  "Full"
+ ],
+ "LEMON CHICKEN HALF": [
+  "Lemon Chicken",
+  "Half"
+ ],
+ "LOLLIPOP DEEP FRY FULL": [
+  "Lollipop Deep Fry",
+  "Full"
+ ],
+ "LOLLIPOP DEEP FRY HALF": [
+  "Lollipop Deep Fry",
+  "Half"
+ ],
+ "LOLLIPOP MANCHURIAN FULL": [
+  "Lollipop Manchurian",
+  "Full"
+ ],
+ "LOLLIPOP MANCHURIAN HALF": [
+  "Lollipop Manchurian",
+  "Half"
+ ],
+ "MANDI PIECES": [
+  "Mandi Pieces",
+  "Full"
+ ],
+ "MANDI RICE": [
+  "Mandi Rice",
+  "Full"
+ ],
+ "MMUTTON DUM BIRIYANI HALF": [
+  "Mutton Dum Biryani",
+  "Half"
+ ],
+ "MUTION JUICY MANDI 2 MEMB": [
+  "Mutton Juicy Mandi",
+  "2 Persons"
+ ],
+ "MUTTON ANGARA MASALA FULL": [
+  "Mutton Angara Masala",
+  "Full"
+ ],
+ "MUTTON ANGARA MASALA HALF": [
+  "Mutton Angara Masala",
+  "Half"
+ ],
+ "MUTTON CHOPS FULL": [
+  "Mutton Chops",
+  "Full"
+ ],
+ "MUTTON CHOPS HALF": [
+  "Mutton Chops",
+  "Half"
+ ],
+ "MUTTON CHOPS MASALA FULL": [
+  "Mutton Chops Masala",
+  "Full"
+ ],
+ "MUTTON CHOPS MASALA HALF": [
+  "Mutton Chops Masala",
+  "Half"
+ ],
+ "MUTTON DUM BIRIYANI FULL": [
+  "Mutton Dum Biryani",
+  "Full"
+ ],
+ "MUTTON FRIED RICE": [
+  "Mutton Fried Rice",
+  "Full"
+ ],
+ "MUTTON GARLIC DRY FULL": [
+  "Mutton Garlic Dry",
+  "Full"
+ ],
+ "MUTTON GARLIC DRY HALF": [
+  "Mutton Garlic Dry",
+  "Half"
+ ],
+ "MUTTON GEE ROAST FULL": [
+  "Mutton Ghee Roast",
+  "Full"
+ ],
+ "MUTTON GEE ROAST HALF": [
+  "Mutton Ghee Roast",
+  "Half"
+ ],
+ "MUTTON HYDERBADI MASALA FULL": [
+  "Mutton Hyderabadi Masala",
+  "Full"
+ ],
+ "MUTTON HYDERBADI MASALA HALF": [
+  "Mutton Hyderabadi Masala",
+  "Half"
+ ],
+ "MUTTON JUICY MANDI 3 MEMBERS": [
+  "Mutton Juicy Mandi",
+  "3 Persons"
+ ],
+ "MUTTON JUICY MANDI 4 MEMB": [
+  "Mutton Juicy Mandi",
+  "4 Persons"
+ ],
+ "MUTTON JUICY MANDI SINGLE": [
+  "Mutton Juicy Mandi",
+  "Single"
+ ],
+ "MUTTON KADAI MASALA FULL": [
+  "Mutton Kadai Masala",
+  "Full"
+ ],
+ "MUTTON KADAI MASALA HALF": [
+  "Mutton Kadai Masala",
+  "Half"
+ ],
+ "MUTTON KAJU GRAVY FULL": [
+  "Mutton Kaju Gravy",
+  "Full"
+ ],
+ "MUTTON KAJU GRAVY HALF": [
+  "Mutton Kaju Gravy",
+  "Half"
+ ],
+ "MUTTON KOLHAPURI MASALA FULL": [
+  "Mutton Kolhapuri Masala",
+  "Full"
+ ],
+ "MUTTON KOLHAPURI MASALA HALF": [
+  "Mutton Kolhapuri Masala",
+  "Half"
+ ],
+ "MUTTON KORMA FULL": [
+  "Mutton Korma",
+  "Full"
+ ],
+ "MUTTON KORMA HALF": [
+  "Mutton Korma",
+  "Half"
+ ],
+ "MUTTON MANDI 2 MEMB": [
+  "Mutton Mandi",
+  "2 Persons"
+ ],
+ "MUTTON MANDI 3 MEMBERS": [
+  "Mutton Mandi",
+  "3 Persons"
+ ],
+ "MUTTON MANDI 4 MEMB": [
+  "Mutton Mandi",
+  "4 Persons"
+ ],
+ "MUTTON MANDI SINGLE": [
+  "Mutton Mandi",
+  "Single"
+ ],
+ "MUTTON MUGHLAI MASALA FULL": [
+  "Mutton Mughlai Masala",
+  "Full"
+ ],
+ "MUTTON MUGHLAI MASALA HALF": [
+  "Mutton Mughlai Masala",
+  "Half"
+ ],
+ "MUTTON PAPER DRY FULL": [
+  "Mutton Paper Dry",
+  "Full"
+ ],
+ "MUTTON PAPER DRY HALF": [
+  "Mutton Paper Dry",
+  "Half"
+ ],
+ "MUTTON PAPER MASALA FULL": [
+  "Mutton Paper Masala",
+  "Full"
+ ],
+ "MUTTON PAPER MASALA HALF": [
+  "Mutton Paper Masala",
+  "Half"
+ ],
+ "OMELET": [
+  "Omelette",
+  "Full"
+ ],
+ "OMELET DOUBLE": [
+  "Omelette Double",
+  "Full"
+ ],
+ "PAAN": [
+  "Paan",
+  "Full"
+ ],
+ "PANEER BUTTER MASALA": [
+  "Paneer Butter Masala",
+  "Full"
+ ],
+ "PANEER CHILLI DRY": [
+  "Paneer Chilli Dry",
+  "Full"
+ ],
+ "PANEER CHILLI MASALA": [
+  "Paneer Chilli Masala",
+  "Full"
+ ],
+ "PANEER FRIED RICE": [
+  "Paneer Fried Rice",
+  "Full"
+ ],
+ "PANEER KADAI MASALA": [
+  "Paneer Kadai Masala",
+  "Full"
+ ],
+ "PARCEL": [
+  "Parcel",
+  "Full"
+ ],
+ "PLATE SHAWARMA": [
+  "Plate Shawarma",
+  "Full"
+ ],
+ "QUARTER RICE": [
+  "Quarter Rice",
+  "Full"
+ ],
+ "S.P. SHAWARMA": [
+  "S.P. Shawarma",
+  "Full"
+ ],
+ "SHAWARMA": [
+  "Shawarma",
+  "Full"
+ ],
+ "SHAWARMA KHUBUS": [
+  "Shawarma Khubus",
+  "Full"
+ ],
+ "SILON PAROTA": [
+  "Silon Parota",
+  "Full"
+ ],
+ "SPECIAL PAROTA": [
+  "Special Parota",
+  "Full"
+ ],
+ "VEG FRIED RICE": [
+  "Veg Fried Rice",
+  "Full"
+ ],
+ "VEG NOODLES": [
+  "Veg Noodles",
+  "Full"
+ ],
+ "WATER BOTTLE 1 LTR.": [
+  "Water Bottle 1 Ltr",
+  "Full"
+ ],
+ "WATER BOTTLE 1/2 LTR.": [
+  "Water Bottle ½ Ltr",
+  "Full"
+ ],
+ "WATER BOTTLE 2LTR.": [
+  "Water Bottle 2 Ltr",
+  "Full"
+ ],
+ "WHEAT PAROTA": [
+  "Wheat Parota",
+  "Full"
+ ],
+ "EGG BURJI": [
+  "Egg Bhurji",
+  "Full"
+ ]
+}
